@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+    <head>
+        <meta charset="UTF-8"/>
+        <title>PBF114010 生嘉誠</title>
+    </head>
+    <body>
+        <script>
+            let obj = new Object();
+            obj.x =3;
+            obj.y =4;
+            obj.show=function(){
+                console.log("Hello World");
+            }
+            console.log(obj);
+            console.log(obj.x + obj.y);
+            obj.show();
+
+            let man = new Object();
+            man.age = 20;
+            man.name = "Wang";
+            man.talk = function(){
+                console.log("我是",this.name,"我今年",this.age);
+            };
+
+
+            console.log(man);
+            console.log(man.age);
+            console.log(man.age>18);
+            man.talk();
+
+
+            let man = {
+                age:20,
+                name:"Wang",
+                talk:function(){
+                    console.log("我是",this.name,"我今年",this.age);
+                }
+            }
+            console.log(man);
+            console.log(man.age);
+            console.log(man.age>18);
+            man.talk();
+
+
+            let number = [88,100,65];
+            number.push(99);
+            number.push(77);
+            console.log(number);
+            console.log(number[0]);
+            console.log(number[4]);
+
+             let num = [100,80,90,30,50,60,80];
+            let total = 0 ;
+            for  (let i = 0 ; i < num.length; i++){
+                total = total + num[i];
+            }
+            console.log("總和："+ total);
+            let avg = total / num.length ;
+            console.log("平均數：",avg);
+
+
+           
+           console.log(window);
+           console.log(window.innerWidth, window.innerHeight);
+           console.log(window.screen.width,window.screen.height);
+           document.write("瀏覽器可用寬度："+ screen.availWidth,"<br>"+"瀏覽器可用高度："+screen.availHeight);
+           document.write("<br>現在網址："+window.location.href);
+           console.log(window.location.href);
+
+           //window.location.href = "https://google.com.tw";
+
+           console.log(window.document);
+           console.dir(window.document);
+
+           console.log(window.document.title);
+           document.title = "DOM-document&window基本介紹";
+
+           console.log(document.body);
+           console.log(document.body.innerHTML);
+           console.log(document.body.innerText);
+
+           document.body.innerText = "更改了body內呈現的文字";
+           </script>
+
+           <p id = "id1" class = "class1">我是id1，class1</p>
+           <script src = "test.js"></script>
+
+
+           <p id = "id2" class = "class1">我是id2，class1</p>
+           <script>
+                var el2 = document.querySelector('id2');
+                el2.innerHTML='id2也被修改了';
+           </script>
+
+           <p id = "id3" class = "class2">我是id3，class2</p>
+           <script>
+                var el3 = document.querySelector('.class2');
+                el3.innerHTML='<b>最後id3</b>也被修改了';
+           
+        </script>
+    </body>
+</html>
+
+
+           
